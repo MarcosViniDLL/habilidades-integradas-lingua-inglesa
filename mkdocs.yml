@@ -1,0 +1,53 @@
+site_name: Habilidades Integradas em Língua Inglesa
+site_description: Resumos organizados para estudo da disciplina.
+site_author: Marcos Vinicius de Lira Lourenço
+
+theme:
+  name: material
+  language: pt-BR
+
+  palette:
+    scheme: default
+    primary: teal
+    accent: light blue
+
+  font:
+    text: Inter
+    code: JetBrains Mono
+
+  features:
+    - navigation.expand
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - toc.follow
+    - navigation.instant
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - 👋 Início: index.md
+
+  - 📖 Capítulo 1 — Estratégias de Leitura: capitulo-01.md
+  - 🔤 Capítulo 2 — Homophones, Homographs e Homonyms: capitulo-02.md
+  - 🧩 Capítulo 3 — Morfologia: capitulo-03.md
+  - 🏷️ Capítulo 4 — Affixation: capitulo-04.md
+  - 🔢 Capítulo 5 — Word Counting: capitulo-05.md
+  - 🔊 Capítulo 6 — Phonemic Chart: capitulo-06.md
+
+  - 🎯 Guia para a VA: guia-de-estudos.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+
+extra:
+  generator: false
+
+copyright: |
+  © 2026 Marcos Vinicius De Lira Lourenço • Material desenvolvido para estudos pessoais.
